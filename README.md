@@ -1,6 +1,6 @@
 # Uday Deshmukh
 
-[Portfolio](https://udaydeshmukh.pages.dev) · [LinkedIn](https://www.linkedin.com/in/uday-deshmukh-b8170a397) · [Instagram](https://www.instagram.com/uday_deshmukh.i/)
+[LinkedIn](https://www.linkedin.com/in/uday-deshmukh-b8170a397) · [Instagram](https://www.instagram.com/uday_deshmukh.i/)
 
 ## About me
 
